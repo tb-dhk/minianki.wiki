@@ -16,6 +16,9 @@ bugs fixed:
 - saving issues
 - txt exportation lacked line breaks
 - impt no longer accepts blank cards
+- **from beta:**
+  - traces of save command still printed ("x cards saved.")
+  - removed duplicate impt method
 
 ## version 0.1
 
