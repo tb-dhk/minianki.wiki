@@ -21,3 +21,4 @@ note: this list is not exhaustive.
 - support for more decks + subdecks
 - turn .userdata into a tarball/zip of sorts and give it .mnak file format?
 - tty version
+- gui version (possible fork)
