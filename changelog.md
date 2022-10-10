@@ -10,8 +10,6 @@ changes made:
   - suspend cards
   - delete cards
 - help message now contains version number and support contact
-
-not in v0.2.0-alpha:
 - init and save command removed (all take place automatically)
 
 bugs fixed:
