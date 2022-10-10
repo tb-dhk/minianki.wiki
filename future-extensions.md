@@ -1,6 +1,6 @@
 note: this list is not exhaustive.
 
-# future minor releases (build-up to v1)
+# future minor releases (now to v1.0.0)
 **goal for v1: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
 
 ## v0.3.0 (leech update)
@@ -49,9 +49,9 @@ note: this list is not exhaustive.
   - basic (and reversed card) card type
 - sibling burying
 
-**any further extension beyond the above will probably v1. if there is no extension, the last planned release here (v0.9.0) will be the first v1 release.**
+**any further extension beyond the above will probably be part of v1. if there is no extension, the last planned release here (v0.9.0) will be the first v1 release.**
 
-# future major releases (v1 and above)
+# future major releases (beyond v1.0.0, possibly within v1 itself)
 - support for .apkg/.colpkg
 - other card types
   - basic (optional reversed card)
