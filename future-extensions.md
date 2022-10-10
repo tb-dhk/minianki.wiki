@@ -1,4 +1,4 @@
-note: this list is not exhaustive.
+note: this list is not exhaustive, nor set in stone. this is just an outline of all required functions/features to be added to minianki in future releases.
 
 # future minor releases (now to v1.0.0)
 **goal for v1: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
