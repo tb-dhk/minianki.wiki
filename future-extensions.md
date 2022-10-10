@@ -1,3 +1,5 @@
+note: this list is not exhaustive.
+
 - reformat [learnvars.py](https://github.com/shuu-wasseo/minianki/blob/main/.userdata/learnvars.csv) + functions for proper formatting of deck options **(coming in v0.2.0)** 
 - inclusion of more deck options
   - general deck options (to be placed in [learnvars.py](https://github.com/shuu-wasseo/minianki/blob/main/.userdata/learnvars.csv)):
