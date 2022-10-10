@@ -1,5 +1,26 @@
 # version 0
+
+## version 0.2
+
+### version 0.2.0
+changes made:
+- reformatted learnvars.py + functions for proper formatting of deck options
+- added insertion order deck option
+- added browse deck function where user can:
+  - suspend cards
+  - delete cards
+- help message now contains version number and support contact
+
+not in v0.2.0-alpha:
+- init and save command removed (all take place automatically)
+
+bugs fixed:
+- saving issues
+- txt exportation lacked line breaks
+- impt no longer accepts blank cards
+
 ## version 0.1
+
 ### version 0.1.2
 main bug fixes:
 - duplicate cards now properly handled
@@ -7,9 +28,11 @@ main bug fixes:
 - no more erroneous references in README.md
 - rephrased descriptions of mnak command categories for more clarity
 - validation of scheduling choice input in learning/reviewing sessions
+
 ### version 0.1.1
 main bug fixes:
 - fixed README.md (added requirements)
+
 ### version 0.1.0
 features:
 - one deck, no subdecks
