@@ -2,15 +2,19 @@
 - inclusion of more deck options
   - general deck options (to be placed in [learnvars.py](https://github.com/shuu-wasseo/minianki/blob/main/.userdata/learnvars.csv)):
     - insertion order (sequential/random) **(coming in v0.2.0)** 
-    - leech threshold (number) **(coming in v0.2.0)** 
+    - leech threshold (number) **(coming in v0.3.0)** 
     - timer limit (number, in seconds)
     - show timer (true/false)
   - card attributes (part of card class)
-    - leech count (number) **(coming in v0.2.0)** 
+    - leech count (number) **(coming in v0.3.0)** 
     - review interval (number)
+- browsing
+- card actions
+  - suspension **(coming in v0.2.0)** 
+  - deletion **(coming in v0.2.0)** 
 - other anki preferences
 - timer
 - footer
 - stats page
 - support for more decks + subdecks
-- fullscreen mode
+- tty version
