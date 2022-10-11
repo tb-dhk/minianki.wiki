@@ -5,10 +5,10 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 
 ## v0.4.0 (cardcount update)
 - new deck options
-  - max consecutive new cards (number)
   - review limit caps new count?
 - display untouched cards + ls 0 cards + ls 1 cards + ls 2 cards + reviewed cards
 - display version number and support email in startup/help message
+- changelog
 
 ## v0.5.0 (timer update)
 - new deck options
@@ -21,7 +21,6 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 ## v0.6.0 (browse update)
 - filtering/sorting of decks
 - tags + flags
-- changelog
 
 ## v0.7.0 (preference update)
 - backups
