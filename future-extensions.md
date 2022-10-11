@@ -51,7 +51,7 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 
 **any further extension beyond the above will probably be part of v1. if there is no extension, the last planned release here (v0.9.0) will be the first v1 release.**
 
-# future major releases (beyond v1.0.0, possibly within v1 itself)
+# future major releases (v1.0.0 and beyond, possibly within v1 itself)
 - support for .apkg/.colpkg
 - other card types
   - basic (optional reversed card)
