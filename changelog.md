@@ -1,6 +1,6 @@
 # version 0
 
-## version 0.3
+## version 0.3 (leech + separator update)
 
 ### version 0.3.0
 new features:
@@ -15,7 +15,7 @@ changes made:
 bugs fixed:
 - boolean variables properly formatted
 
-## version 0.2
+## version 0.2 (first update)
 
 ### version 0.2.1
 main bug fixes:
@@ -25,7 +25,7 @@ main bug fixes:
   - README.md command list updated
   - renamed import.txt to impt.txt (reflected in README.md)
 
-### version 0.2.0
+### version 0.2.0 
 changes made:
 - reformatted learnvars.py + functions for proper formatting of deck options
 - added insertion order deck option
@@ -43,7 +43,7 @@ bugs fixed:
   - traces of save command still printed ("x cards saved.")
   - removed duplicate impt method
 
-## version 0.1
+## version 0.1 (initial release)
 
 ### version 0.1.1
 main bug fixes:
