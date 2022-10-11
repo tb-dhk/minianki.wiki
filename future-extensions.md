@@ -7,8 +7,6 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 - new deck options
   - max consecutive new cards (number)
   - review limit caps new count?
-- new card attributes
-  - new interval (number)
 - display untouched cards + ls 0 cards + ls 1 cards + ls 2 cards + reviewed cards
 - display version number and support email in startup/help message
 
