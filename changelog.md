@@ -26,22 +26,20 @@ main bug fixes:
   - renamed import.txt to impt.txt (reflected in README.md)
 
 ### version 0.2.0 
-changes made:
-- reformatted learnvars.py + functions for proper formatting of deck options
-- added insertion order deck option
+new features:
 - added browse deck function where user can:
   - suspend cards
   - delete cards
-- help message now contains version number and support contact
+- added insertion order deck option
+
+changes made:
+- reformatted learnvars.py + functions for proper formatting of deck options
 - init and save command removed (all take place automatically)
 
 bugs fixed:
 - saving issues
 - txt exportation lacked line breaks
 - impt no longer accepts blank cards
-- **from beta:**
-  - traces of save command still printed ("x cards saved.")
-  - removed duplicate impt method
 
 ## version 0.1 (initial release)
 
