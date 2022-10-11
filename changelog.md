@@ -19,7 +19,7 @@ bugs fixed:
 
 ### version 0.2.1
 main bug fixes:
-  - queue cards did not save to deck properly - new duedates not saved
+  - queue cards previously did not save to deck properly - new duedates not saved
   - removed test data
   - save function now automatically removes all duplicate cards in deck
   - README.md command list updated
