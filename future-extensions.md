@@ -27,6 +27,7 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 - new preference menu
 - preferences
   - backups
+  - cardcount colors
 
 ## v0.8.0 (stats + decks update)
 - stats page
