@@ -8,7 +8,6 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
   - review limit caps new card limit?
 - display untouched cards + ls 0 cards + ls 1 cards + reviewed cards
 - display version number and support email in startup/help message
-- changelog
 
 ## v0.5.0 (timer update)
 - new deck options
@@ -29,13 +28,16 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
   - backups
   - cardcount colors
 
-## v0.8.0 (stats + decks update)
+## v0.8.0 (stats + changelog update)
 - stats page
+- changelog
+
+## v0.9.0 (decks update)
 - support for subdecks + multiple decks
 - new deck options
   - parent scheduling prioritised over child?
 
-## v0.9.0 (cards update)
+## v0.10.0 (cards update)
 - deck options unique to every deck
 - new card type
   - basic (and reversed card) card type
