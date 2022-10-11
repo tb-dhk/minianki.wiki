@@ -3,15 +3,6 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 # future minor releases (now to v1.0.0)
 **goal for v1: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
 
-## v0.3.0 (leech update)
-- new deck options
-  - leech threshold (number)
-- new card attributes
-  - leech count (number)
-- card actions
-  - add card (without import.txt)
-  - bury card
-
 ## v0.4.0 (cardcount update)
 - new deck options
   - max consecutive new cards (number)
@@ -19,6 +10,7 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 - new card attributes
   - new interval (number)
 - display untouched cards + ls 0 cards + ls 1 cards + ls 2 cards + reviewed cards
+- display version number and support email in startup/help message
 
 ## v0.5.0 (timer update)
 - new deck options
