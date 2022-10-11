@@ -21,6 +21,7 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 ## v0.6.0 (browse update)
 - filtering/sorting of decks
 - tags + flags
+- changelog
 
 ## v0.7.0 (preference update)
 - backups
