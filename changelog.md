@@ -1,6 +1,12 @@
 # version 0
 
-## version 0.2
+## version 0.2.1
+main bug fixes:
+  - queue cards did not save to deck properly - new duedates not saved
+  - removed test data
+  - save function now automatically removes all duplicate cards in deck
+  - README.md command list updated
+  - renamed import.txt to impt.txt (reflected in README.md)
 
 ### version 0.2.0
 changes made:
@@ -22,16 +28,13 @@ bugs fixed:
 
 ## version 0.1
 
-### version 0.1.2
+### version 0.1.1
 main bug fixes:
 - duplicate cards now properly handled
 - learning/review sessions no longer have duplicate cards in the queue at times
 - no more erroneous references in README.md
 - rephrased descriptions of mnak command categories for more clarity
 - validation of scheduling choice input in learning/reviewing sessions
-
-### version 0.1.1
-main bug fixes:
 - fixed README.md (added requirements)
 
 ### version 0.1.0
