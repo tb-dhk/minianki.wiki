@@ -1,6 +1,23 @@
 # version 0
 
-## version 0.2.1
+## version 0.3
+
+### version 0.3.0
+new features:
+- added leech threshold and again count
+- added "add" and "bury" card actions
+- support for different delimiters/separators
+
+changes made:
+- .guides/faq.txt and README.md updated to reflect current plans
+- browse command renamed to deck, import renamed to impt (standardisation across methods, files and commands)
+
+bugs fixed:
+- boolean variables properly formatted
+
+## version 0.2
+
+### version 0.2.1
 main bug fixes:
   - queue cards did not save to deck properly - new duedates not saved
   - removed test data
