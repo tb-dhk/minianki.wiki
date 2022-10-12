@@ -3,13 +3,21 @@
 ## version 0.4 (cardcount update)
 
 ### version 0.4.0
-- new commands:
+new commands:
   - update: updates minianki (git fetch)
-- new deck options:
+ 
+new deck options:
   - review limit caps new card limit?
-- display untouched cards + ls 0 cards + ls 1 cards + reviewed cards
+
+new features:
+- display untouched cards + ls 0 cards (still learning, on first learning step) + ls 1 cards (still learning, on second learning step) + reviewed cards
 - display version number and support email in startup/help message
+- warning for outdated users
+
+main bug fixes
 - updated README.md with new commands
+- fixed handling of boolean card attributes
+- fixed datetime values
 
 ## version 0.3 (leech + separator update)
 
