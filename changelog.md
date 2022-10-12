@@ -2,6 +2,7 @@
 
 ## version 0.4 (cardcount update)
 
+### version 0.4.0
 - new commands:
   - update: updates minianki (git fetch)
 - new deck options:
