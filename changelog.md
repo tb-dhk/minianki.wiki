@@ -1,5 +1,15 @@
 # version 0
 
+## version 0.4
+
+- new commands:
+  - update: updates minianki (git fetch)
+- new deck options:
+  - review limit caps new card limit?
+- display untouched cards + ls 0 cards + ls 1 cards + reviewed cards
+- display version number and support email in startup/help message
+- updated README.md with new commands
+
 ## version 0.3 (leech + separator update)
 
 ### version 0.3.0
