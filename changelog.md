@@ -1,6 +1,6 @@
 # version 0
 
-## version 0.4
+## version 0.4 (cardcount update)
 
 - new commands:
   - update: updates minianki (git fetch)
