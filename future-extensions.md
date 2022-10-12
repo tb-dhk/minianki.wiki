@@ -8,14 +8,14 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
   - review limit caps new card limit?
 - display untouched cards + ls 0 cards + ls 1 cards + reviewed cards
 - display version number and support email in startup/help message
-- card actions
-  - forget cards
 
 ## v0.5.0 (timer update)
 - new deck options
   - timer limit (number, in seconds)
   - show timer (true/false)
 - timer
+- card actions
+  - forget cards
 
 ## v0.6.0 (browse update)
 - filtering/sorting of decks
