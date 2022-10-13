@@ -1,42 +1,42 @@
 note: this list is not exhaustive, nor set in stone. this is just an outline of all required functions/features to be added to minianki in future releases.
 
-# future minor releases (now to v1.0.0)
-**goal for v1: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
+# future minor releases (now to v2.0.0)
+**goal for v2: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
 
-## v0.6.0 (browse update)
+## v1.1.0 (browse update)
 - filtering/sorting of decks
 - tags + flags
 - backups
 
-## v0.7.0 (preference update)
+## v1.2.0 (preference update)
 - new preference menu
 - preferences
   - backups
   - cardcount colors
 
-## v0.8.0 (stats + changelog update)
+## v1.3.0 (stats + changelog update)
 - stats page
 - changelog
 
-## v0.9.0 (decks update)
+## v1.4.0 (decks update)
 - support for subdecks + multiple decks
 - new deck options
   - parent scheduling prioritised over child?
 
-## v0.10.0 (cards update)
+## v1.5.0 (cards update)
 - deck options unique to every deck
 - new card type
   - basic (and reversed card) card type
 - sibling burying
 
-**any further extension beyond the above will probably be part of v1. if there is no extension, the last planned release here (v0.9.0) will be the first v1 release.**
+**any further extension beyond the above will probably be part of v2. if there is no extension, the last planned release here will be the first v2 release.**
 
-# future major releases (v1.0.0 and beyond, possibly within v1 itself)
+# future major releases (v2.0.0 and beyond, possibly within v2 itself)
 - support for .apkg/.colpkg
 - other card types
   - basic (optional reversed card)
   - cloze
-- accounts
+- accounts?
 - turn .userdata / decks into a tarball/zip of sorts and rename it to .mnak file format?
 
 # possible extensions
