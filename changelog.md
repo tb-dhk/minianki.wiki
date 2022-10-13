@@ -1,5 +1,23 @@
 # version 0
 
+## version 0.5 (timer update)
+
+### version 0.5.0
+new commands:
+- update: updates minianki (git fetch)
+
+new deck options:
+- timer limit (number, in seconds)
+- show timer (true/false)
+- funky typing animation on intro text (true/false)
+
+new features:
+- timer
+- prints time spent at end of every learning session
+
+new card actions:
+  - forget cards
+
 ## version 0.4 (cardcount update)
 
 ### version 0.4.0
