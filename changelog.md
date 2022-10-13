@@ -1,3 +1,6 @@
+# version 1
+coming soon!
+
 # version 0
 
 ## version 0.5 (timer update)
