@@ -3,14 +3,6 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 # future minor releases (now to v1.0.0)
 **goal for v1: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
 
-## v0.5.0 (timer update)
-- new deck options
-  - timer limit (number, in seconds)
-  - show timer (true/false)
-- timer
-- card actions
-  - forget cards
-
 ## v0.6.0 (browse update)
 - filtering/sorting of decks
 - tags + flags
