@@ -1,5 +1,19 @@
 # version 1
 
+## version 1.1
+new features:
+- update confirmation
+- sorting of deck
+- tags and flags
+- automatic backups
+- load command (load backups)
+
+other changes:
+- more readable prompts (less lengthy, point form)
+
+main bug fixes:
+- userdata is no longer overwritten on update
+
 ## version 1.0
 
 ### version 1.0.0
