@@ -1,6 +1,8 @@
 # version 1
+- developed versions of minianki with all essential parts of anki + some extra features
+- all releases are stable and backwards-compatible
 
-## version 1.1
+## version 1.1 (backup update)
 new features:
 - update confirmation
 - sorting of deck
@@ -24,6 +26,8 @@ main bug fixes:
 - fixed update command (did not work properly when local version of minianki and github version conflicted)
 
 # version 0
+- development versions of minianki wtih all essential parts of anki
+- all releases are stable but may not be backwards-compatible
 
 ## version 0.5 (timer update)
 new commands:
@@ -94,7 +98,7 @@ bugs fixed:
 - txt exportation lacked line breaks
 - impt no longer accepts blank cards
 
-## version 0.1 (initial release)
+## version 0.1
 
 ### version 0.1.1
 main bug fixes:
