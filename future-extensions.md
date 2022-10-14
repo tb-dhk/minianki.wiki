@@ -12,6 +12,7 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 ## v1.3.0 (stats + changelog update)
 - stats page
 - changelog
+- search function (deck)
 
 ## v1.4.0 (decks update)
 - support for subdecks + multiple decks
