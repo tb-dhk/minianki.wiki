@@ -15,8 +15,6 @@ main bug fixes:
 - userdata is no longer overwritten on update
 
 ## version 1.0
-
-### version 1.0.0
 main changes (mostly for aesthetics):
 - newlines between commands and output
 - indentation/alignment of printed text
@@ -28,8 +26,6 @@ main bug fixes:
 # version 0
 
 ## version 0.5 (timer update)
-
-### version 0.5.0
 new commands:
 - update: updates minianki (git fetch)
 
@@ -46,8 +42,6 @@ new card actions:
   - forget cards
 
 ## version 0.4 (cardcount update)
-
-### version 0.4.0
 new deck options:
   - review limit caps new card limit?
 
@@ -62,8 +56,6 @@ main bug fixes
 - fixed datetime values
 
 ## version 0.3 (leech + separator update)
-
-### version 0.3.0
 new features:
 - added leech threshold and again count
 - added "add" and "bury" card actions
