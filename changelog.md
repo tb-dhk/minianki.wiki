@@ -1,5 +1,15 @@
 # version 1
-coming soon!
+
+## version 1.0
+
+### version 1.0.0
+main changes (mostly for aesthetics):
+- newlines between commands and output
+- indentation/alignment of printed text
+- new warnings for outdated users
+
+main bug fixes:
+- fixed update command (did not work properly when local version of minianki and github version conflicted)
 
 # version 0
 
