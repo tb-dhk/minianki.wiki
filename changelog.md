@@ -2,6 +2,21 @@
 - developed versions of minianki with all essential parts of anki + some extra features
 - all releases are stable and backwards-compatible
 
+## version 1.2 (preferences + colors update)
+new features:
+- preferences menu
+  - backup location (in ~/.config by default)
+  - cardcount colors (blue, red and green by default based on anki)
+ 
+other changes:
+- periods placed after index numbers in deck viewing to set them apart from the main terms
+- .userdata renamed to .mnakdata
+- learnvars.csv renamed to config.csv (this file was initially accidentally left in v1.1 and not touched or used)
+
+main bug fixes:
+- fixed update and version number compatibility (3dig to 2+1dig)
+- v1.1 had a very big problem where backup dirs would not actually load and just duplicate within each other
+
 ## version 1.1 (backup update)
 new features:
 - update confirmation
