@@ -5,6 +5,15 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 
 ## v1.3.0 (stats + changelog update)
 - stats page
+  - future due
+  - calendar (7x53 grid)
+  - reviews per day
+  - pie chart with all cards
+  - review intervals
+  - card ease
+  - hourly breakdown
+  - answer buttons
+  - added cards
 - changelog
 - search function (deck)
 
