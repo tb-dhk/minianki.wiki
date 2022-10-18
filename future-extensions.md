@@ -4,6 +4,10 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 **goal for v2: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
 
 ## v1.3.0 (stats + changelog update)
+- new color options (card options during learning/review sessions)
+- termgraph abandoned, plotext used instead
+- config.csv and prefs.csv converted to .mnak
+- stats command
 - stats page
   - future due
   - calendar (7x53 grid)
