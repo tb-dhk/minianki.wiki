@@ -18,7 +18,6 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
   - hourly breakdown
   - answer buttons
   - added cards
-- changelog
 - search function (deck)
 
 ## v1.4.0 (decks update)
@@ -32,16 +31,22 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
   - basic (and reversed card) card type
 - sibling burying
 
-**any further extension beyond the above will probably be part of v2. if there is no extension, the last planned release here will be the first v2 release.**
-
-# future major releases (v2.0.0 and beyond, possibly within v2 itself)
-- support for .apkg/.colpkg
+## v1.6.0 (cards update 2)
 - other card types
   - basic (optional reversed card)
   - cloze
-- accounts?
+
+**any further extension beyond the above will probably be part of v2. if there is no extension, the last planned release here will be the first v2 release.**
+
+# future major releases (v2.0.0 and beyond, possibly within v2 itself)
+## v2.0.0
+- changelog
+- accounts
+- directory restructuring
+
+## v2.1.0
+- support for .apkg/.colpkg
 - turn .userdata / decks into a tarball/zip of sorts and rename it to .mnak file format?
 
 # possible extensions
 - tty version (long-term goal for minianki)
-- gui version (possible fork)
