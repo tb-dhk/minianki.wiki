@@ -1,6 +1,6 @@
 # version 1
 - developed versions of minianki with all essential parts of anki + some extra features
-- all releases are stable and backwards-compatible
+- all releases are stable but may not be completely backwards-compatible
 
 ## version 1.2 (preferences + colors update)
 new features:
