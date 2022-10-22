@@ -6,11 +6,12 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 ## v1.4.0 (decks update)
 - support for subdecks + multiple decks
   - move variable imports into learning sessions / variable editing
-  - import cards from json
-  - merge sched.mnak and nsched.mnak into deck.mnak
-  - impt() function imports into new json
-  - save saves to deck.mnak
-  - learn, settings, stats and deck are now deck-specific 
+  - get cards from json
+  - merge sched.mnak, nsched.mnak and config.mnak into deck.mnak
+  - config.mnak data goes into minianki.py
+  - reformat all commands to fit json
+  - init and save go into new json
+  - manual impt, add, learn, settings, stats and deck are now deck-specific 
 - new deck options
   - parent scheduling prioritised over child?
 - changelog
