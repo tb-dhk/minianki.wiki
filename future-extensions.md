@@ -27,7 +27,7 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
   - basic (optional reversed card)
   - cloze
 
-## v0.12.0 (cards update 2)
+## v0.12.0 (media update)
 - media support
 
 **any further extension beyond the above will probably be part of v1.**
