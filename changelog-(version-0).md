@@ -4,6 +4,7 @@
   - phase 1: essential features of anki, rapid development
   - phase 2: extra features of anki, slightly slower development but more features per release
   - phase 3: most features of anki, mainly focusing on supporting decks and card types
+- all releases within the same phase should be backwards compatible (especially phase 2-3)
 
 ## version 0.9+ (phase 3)
 - not compatible with previous phase
@@ -16,7 +17,6 @@
 
 ## version 0.6 - 0.8 (previously 1.0 - 1.3, phase 2)
 - developed versions of minianki with all essential parts of anki + some extra features.
-- all releases under this phase are mostly backwards-compatible with each other.
 - not compatible with previous phase.
 
 ### version 0.8 (stats + search update)
@@ -79,7 +79,6 @@ other changes:
 
 ## version 0.1 - 0.5 (phase 1)
 - development versions of minianki with the most essential parts of anki.
-- all releases may be backwards-compatible.
 
 ### version 0.5 (timer update)
 new commands:
