@@ -1,8 +1,34 @@
-# version 1
+# version 0.6+
 - developed versions of minianki with all essential parts of anki + some extra features
 - all releases are stable but may not be completely backwards-compatible
 
-## version 1.2 (preferences + colors update)
+## version 0.8 (stats + search update)
+
+new features:
+- stats command + page (plotext)
+  - future due, review intervals, card ease (bars)
+  - calendar for review count (heatmap)
+  - reviews per day, added cards (past 30 days)
+  - hourly breakdown (split into 2 graphs)
+  - answer buttons (split into 3 graphs)
+  - all cards (originally pie chart but now in table format)
+  - warning message to zoom out
+- new color options (card options during learning/review sessions)
+- search function (deck)
+
+other changes:
+- makefile contains new library
+- config.csv and prefs.csv converted to .mnak
+- faq updated (media is now planned for future versions)
+- README updated (faq and stats command)
+- deck prompt updated (search function)
+
+main bug fixes:
+- extra (incorrect) delay text shown after each card removed
+- backups not properly dealt with (usually wiped out)
+- extra newlines in deck removed
+
+## version 0.7 (preferences + colors update)
 new features:
 - preferences menu
   - backup location (in ~/.config by default)
@@ -17,30 +43,25 @@ main bug fixes:
 - fixed update and version number compatibility (3dig to 2+1dig)
 - v1.1 had a very big problem where backup dirs would not actually load and just duplicate within each other
 
-## version 1.1 (backup update)
+## version 0.6 (backup update)
 new features:
 - update confirmation
 - sorting of deck
 - tags and flags
 - automatic backups
 - load command (load backups)
-
-other changes:
-- more readable prompts (less lengthy, point form)
-
-main bug fixes:
-- userdata is no longer overwritten on update
-
-## version 1.0
-main changes (mostly for aesthetics):
 - newlines between commands and output
 - indentation/alignment of printed text
 - new warnings for outdated users
 
 main bug fixes:
 - fixed update command (did not work properly when local version of minianki and github version conflicted)
+- userdata is no longer overwritten on update
 
-# version 0
+other changes:
+- more readable prompts (less lengthy, point form)
+
+# version 0.1 - 0.5
 - development versions of minianki wtih all essential parts of anki
 - all releases are stable but may not be backwards-compatible
 
