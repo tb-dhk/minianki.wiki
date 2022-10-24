@@ -1,9 +1,9 @@
 note: this list is not exhaustive, nor set in stone. this is just an outline of all required functions/features to be added to minianki in future releases.
 
-# future minor releases (now to v2.0.0)
-**goal for v2: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
+# future minor releases (now to v1.0.0)
+**goal for v1: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
 
-## v1.4.0 (decks update)
+## v0.9.0 (decks update)
 - support for subdecks + multiple decks
   - move variable imports into learning sessions / variable editing
   - get cards from json
@@ -16,28 +16,32 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
   - parent scheduling prioritised over child?
 - changelog
 
-## v1.5.0 (cards update)
+## v0.10.0 (cards update)
 - deck options unique to every deck
 - new card type
   - basic (and reversed card) card type
 - sibling burying
 
-## v1.6.0 (cards update 2)
+## v0.11.0 (cards update 2)
 - other card types
   - basic (optional reversed card)
   - cloze
 
-**any further extension beyond the above will probably be part of v2. if there is no extension, the last planned release here will be the first v2 release.**
+## v0.12.0 (cards update 2)
+- media support
 
-# future major releases (v2.0.0 and beyond, possibly within v2 itself)
-## v2.0.0
+**any further extension beyond the above will probably be part of v1.**
+
+# future major releases (v1.0.0 and beyond, possibly within v1 itself)
+## v1.0.0
 - changelog
 - accounts
 - directory restructuring
 
-## v2.1.0
+## v1.1.0
 - support for .apkg/.colpkg
 - turn .userdata / decks into a tarball/zip of sorts and rename it to .mnak file format?
 
 # possible extensions
 - tty version (long-term goal for minianki)
+- discord bot
