@@ -1,9 +1,25 @@
-# version 0.6+
-- developed versions of minianki with all essential parts of anki + some extra features
-- all releases are stable but may not be completely backwards-compatible
+# version 0
+- development versions of minianki.
+- 3 phases of development:
+  - phase 1: essential features of anki, rapid development
+  - phase 2: extra features of anki, slightly slower development but more features per release
+  - phase 3: most features of anki, mainly focusing on supporting decks and card types
 
-## version 0.8 (stats + search update)
+## version 0.9+ (phase 3)
+- not compatible with previous phase
+- major database revamp
+  - json used instead of csv for deck support
+  - deck options moved into card database
 
+### version 0.9
+(see future extensions)
+
+## version 0.6 - 0.8 (previously 1.0 - 1.3, phase 2)
+- developed versions of minianki with all essential parts of anki + some extra features.
+- all releases under this phase are mostly backwards-compatible with each other.
+- not compatible with previous phase.
+
+### version 0.8 (stats + search update)
 new features:
 - stats command + page (plotext)
   - future due, review intervals, card ease (bars)
@@ -28,7 +44,7 @@ main bug fixes:
 - backups not properly dealt with (usually wiped out)
 - extra newlines in deck removed
 
-## version 0.7 (preferences + colors update)
+### version 0.7 (preferences + colors update)
 new features:
 - preferences menu
   - backup location (in ~/.config by default)
@@ -43,7 +59,7 @@ main bug fixes:
 - fixed update and version number compatibility (3dig to 2+1dig)
 - v1.1 had a very big problem where backup dirs would not actually load and just duplicate within each other
 
-## version 0.6 (backup update)
+### version 0.6 (backup update)
 new features:
 - update confirmation
 - sorting of deck
@@ -61,11 +77,11 @@ main bug fixes:
 other changes:
 - more readable prompts (less lengthy, point form)
 
-# version 0.1 - 0.5
-- development versions of minianki wtih all essential parts of anki
-- all releases are stable but may not be backwards-compatible
+## version 0.1 - 0.5 (phase 1)
+- development versions of minianki with the most essential parts of anki.
+- all releases may be backwards-compatible.
 
-## version 0.5 (timer update)
+### version 0.5 (timer update)
 new commands:
 - update: updates minianki (git fetch)
 
@@ -81,7 +97,7 @@ new features:
 new card actions:
   - forget cards
 
-## version 0.4 (cardcount update)
+### version 0.4 (cardcount update)
 new deck options:
   - review limit caps new card limit?
 
@@ -95,7 +111,7 @@ main bug fixes
 - fixed handling of boolean card attributes
 - fixed datetime values
 
-## version 0.3 (leech + separator update)
+### version 0.3 (leech + separator update)
 new features:
 - added leech threshold and again count
 - added "add" and "bury" card actions
@@ -107,8 +123,6 @@ changes made:
 
 bugs fixed:
 - boolean variables properly formatted
-
-## version 0.2 (first update)
 
 ### version 0.2.1
 main bug fixes:
@@ -133,8 +147,6 @@ bugs fixed:
 - saving issues
 - txt exportation lacked line breaks
 - impt no longer accepts blank cards
-
-## version 0.1
 
 ### version 0.1.1
 main bug fixes:
