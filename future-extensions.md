@@ -12,15 +12,16 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
   - reformat all commands to fit json
   - init and save go into new json
   - manual impt, add, learn, settings, stats and deck are now deck-specific 
-- new deck options
-  - parent scheduling prioritised over child?
 - changelog
+- timer
 
 ## v0.10.0 (cards update)
 - deck options unique to every deck
 - new card type
   - basic (and reversed card) card type
 - sibling burying
+- new deck options
+  - parent scheduling prioritised over child?
 
 ## v0.11.0 (cards update 2)
 - other card types
