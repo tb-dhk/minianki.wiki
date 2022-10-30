@@ -3,18 +3,6 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 # future minor releases (now to v1.0.0)
 **goal for v1: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
 
-## v0.9.0 (decks update)
-- support for subdecks + multiple decks
-  - move variable imports into learning sessions / variable editing
-  - get cards from json
-  - merge sched.mnak, nsched.mnak and config.mnak into deck.mnak
-  - config.mnak data goes into minianki.py
-  - reformat all commands to fit json
-  - init and save go into new json
-  - manual impt, add, learn, settings, stats and deck are now deck-specific 
-- changelog
-- timer
-
 ## v0.10.0 (cards update)
 - deck options unique to every deck
 - new card type
