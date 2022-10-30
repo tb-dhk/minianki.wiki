@@ -13,7 +13,41 @@
   - deck options moved into card database
 
 ### version 0.9
-(see future extensions)
+new deck options:
+- timer limit (number, in seconds)
+- show timer (true/false)
+
+new features:
+- timer
+    - prints time spent at end of every learning session
+    - optional show timer after every card (see deck options)
+- support for subdecks + multiple decks (no subdecks of subdecks yet)
+- changelog
+
+other changes:
+- csv replaced with json (complete database revamp)
+- move variable imports into learning sessions / variable editing
+- merge sched.mnak, nsched.mnak and config.mnak into deck.mnak
+- manual impt, add, learn, settings and deck are now deck-specific
+
+json file structure:
+```
+{
+    "deck" : {
+        "subdeck" : {
+            "options" : [],
+            "misc" : {}
+        },
+        "misc" : {
+            "options" : [],
+            "misc" : {}
+        }
+    }
+}
+```
+- every deck must have a "misc" subdeck, which does not function as a subdeck but is rather for all cards that are not in any of the other subdecks.
+- the "misc" dictionaries within each subdeck are to allow for further expansion of the subdeck functionalities.
+- "options" is a list which stores values for deck options. if the main deck is in a learning session, the deck options in the "misc" dictionary wil be used.
 
 ## version 0.6 - 0.8 (previously 1.0 - 1.3, phase 2)
 - developed versions of minianki with all essential parts of anki + some extra features.
