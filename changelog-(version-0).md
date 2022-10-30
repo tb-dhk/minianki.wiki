@@ -36,11 +36,15 @@ json file structure:
     "deck" : {
         "subdeck" : {
             "options" : [],
-            "misc" : {}
+            "misc" : {
+                "card1" : []
+            }
         },
         "misc" : {
             "options" : [],
-            "misc" : {}
+            "misc" : {
+                "card2" : []
+            }
         }
     }
 }
