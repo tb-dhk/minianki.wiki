@@ -4,7 +4,6 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 **goal for v1: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
 
 ## v0.10.0 (cards update)
-- deck options unique to every deck
 - new card type
   - basic (and reversed card) card type
 - sibling burying
