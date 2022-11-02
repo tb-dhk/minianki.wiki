@@ -10,13 +10,12 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 - new deck options
   - parent scheduling prioritised over child?
 
-## v0.11.0 (cards update 2)
+## v0.11.0 (cards 2 + media update)
 - other card types
   - basic (optional reversed card)
   - cloze
-
-## v0.12.0 (media update)
 - media support
+- txt exportation
 
 **any further extension beyond the above will probably be part of v1.**
 
