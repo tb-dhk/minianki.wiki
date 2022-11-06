@@ -5,7 +5,6 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 
 ## v0.11.0 (cards 2 + media update)
 - other card types
-  - basic (optional reversed card)
   - cloze
 - media support
 - txt exportation
