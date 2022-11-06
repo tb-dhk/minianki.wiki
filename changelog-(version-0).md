@@ -131,18 +131,12 @@ other changes:
 ## version 0.1 - 0.5 (phase 1)
 - development versions of minianki with the most essential parts of anki.
 
-### version 0.5 (timer update)
+### version 0.5 (meta-update)
 new commands:
 - update: updates minianki (git fetch)
 
 new deck options:
-- timer limit (number, in seconds)
-- show timer (true/false)
 - funky typing animation on intro text (true/false)
-
-new features:
-- timer
-- prints time spent at end of every learning session
 
 new card actions:
   - forget cards
