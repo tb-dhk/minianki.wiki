@@ -12,6 +12,19 @@
   - json used instead of csv for deck support
   - deck options moved into card database
 
+### version 0.10
+new deck options:
+- parent scheduling overrides child
+
+new card types:
+- basic and reversed
+
+new features:
+- sibling burying
+
+main bug fixes:
+- leech count did not work properly and saving decks might change deck options
+
 ### version 0.9
 new deck options:
 - timer limit (number, in seconds)
