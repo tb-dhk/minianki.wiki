@@ -12,7 +12,7 @@
   - json used instead of csv for deck support
   - deck options moved into card database
 
-### version 0.10
+### version 0.10 (card update)
 new deck options:
 - parent scheduling overrides child
 
@@ -25,7 +25,7 @@ new features:
 main bug fixes:
 - leech count did not work properly and saving decks might change deck options
 
-### version 0.9
+### version 0.9 (timer + subdeck update)
 new deck options:
 - timer limit (number, in seconds)
 - show timer (true/false)
