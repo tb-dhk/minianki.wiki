@@ -9,15 +9,14 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 - media support
 - txt exportation
 
-**any further extension beyond the above will probably be part of v1.**
-
-# future major releases (v1.0.0 and beyond, possibly within v1 itself)
-## v1.0.0
+## v12.0.0
 - changelog
 - accounts
 - directory restructuring
 
-## v1.1.0
+**any further extension beyond the above will probably be part of v1.**
+
+# future major releases (v1.0.0 and beyond, possibly within v1 itself)
 - support for .apkg/.colpkg
 - turn .userdata / decks into a tarball/zip of sorts and rename it to .mnak file format?
 
