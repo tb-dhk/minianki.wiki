@@ -7,7 +7,7 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 - accounts
 - directory restructuring
 
-**any further extension beyond the above will probably be part of v1.**
+**any further extension beyond the above will be part of v1.**
 
 # future major releases (v1.0.0 and beyond, possibly within v1 itself)
 - support for .apkg/.colpkg
