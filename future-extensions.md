@@ -4,7 +4,6 @@ note: this list is not exhaustive, nor set in stone. this is just an outline of 
 **goal for v1: add as many functions from the original desktop app for it to be able to function like anki, excluding external functions like plugins, importing from other file formats, etc.**
 
 ## v12.0.0
-- changelog
 - accounts
 - directory restructuring
 
