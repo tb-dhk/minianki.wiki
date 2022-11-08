@@ -12,6 +12,17 @@
   - json used instead of csv for deck support
   - deck options moved into card database
 
+### version 0.11 (card update 2)
+new card types:
+- cloze
+
+new features:
+- media support
+- txt exportation
+
+removed features:
+- guides
+
 ### version 0.10 (card update)
 new deck options:
 - parent scheduling overrides child
